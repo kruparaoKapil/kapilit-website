@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="51.516" height="53.283" viewBox="0 0 51.516 53.283">
+  <g id="Group_21" data-name="Group 21" transform="translate(1 1)">
+    <path id="Path_62" data-name="Path 62" d="M108.349,116H145.4v44.757H102.114a6.234,6.234,0,1,1,6.234-6.234" transform="translate(-95.88 -109.474)" fill="none" stroke="#121331" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <g id="Group_14" data-name="Group 14" transform="translate(19.334 12.482)">
+      <path id="Path_63" data-name="Path 63" d="M216.255,168.241l21.58-14.61m-3.206-.553,3.206.552-.552,3.206m-21.028,11.4-.006-.006m-.013.009.014-.01.01-.006" transform="translate(-216.236 -153.079)" fill="none" stroke="#ed6c66" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <g id="Group_12" data-name="Group 12" transform="translate(0.375 9.778)">
+        <path id="Path_64" data-name="Path 64" d="M222.874,232.5h-4.3v-6.1h4.3Zm8.591,0h-4.3V220.3h4.3Zm8.591,0h-4.3V213.95h4.3Z" transform="translate(-218.572 -213.95)" fill="none" stroke="#121331" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Group_13" data-name="Group 13" transform="translate(3.838 33.37)">
+        <path id="Path_65" data-name="Path 65" d="M240.131,360.809h14.557" transform="translate(-240.131 -360.809)" fill="none" stroke="#121331" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Group_15" data-name="Group 15" transform="translate(12.462 25.837)">
+      <path id="Path_66" data-name="Path 66" d="M173.465,255.02V236.3c-.04,0,.12-.045,0-.045v-.036l.04,18.724v.036A.409.409,0,0,0,173.465,255.02Z" transform="translate(-173.459 -236.215)" fill="none" stroke="#121331" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    </g>
+    <path id="Path_67" data-name="Path 67" d="M108.349,81.613v38.814a6.234,6.234,0,1,0-12.469,0V81.613a6.234,6.234,0,1,1,12.469,0Z" transform="translate(-95.88 -75.379)" fill="none" stroke="#121331" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  </g>
+</svg>
